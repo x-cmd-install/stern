@@ -14,11 +14,11 @@ x install stern
 
 ## Code insight
 
-Total: **7,001** lines of code across **47** files in the top 5 languages.
+Total: **7,065** lines of code across **47** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,896 | 438 | 735 | 32 |
+| Go | 6,960 | 444 | 735 | 32 |
 | Makefile | 60 | 0 | 20 | 1 |
 | Yaml | 27 | 0 | 0 | 12 |
 | Sh | 13 | 1 | 4 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.0` (2026-10-22)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,933 · **Forks**: 184 · **Open issues**: 171 · **Contributors**: 67
+- **Stars**: 4,932 · **Forks**: 185 · **Open issues**: 171 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 211 · **Open PRs**: 8 · **Closed issues**: 142 · **Open issues**: 29 · **Commits**: 344
+- **Releases**: 28 · **Merged PRs**: 215 · **Open PRs**: 4 · **Closed issues**: 145 · **Open issues**: 26 · **Commits**: 348
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 9 | 7 | 2 | 4 | 11 |
-| last60d | 2026-09-30 | 1 | 21 | 7 | 9 | 4 | 24 |
-| 90d | 2026-08-31 | 1 | 22 | 7 | 10 | 4 | 26 |
-| last180d | 2026-06-02 | 1 | 30 | 8 | 12 | 4 | 30 |
-| 360d | 2025-12-04 | 2 | 36 | 8 | 13 | 4 | 36 |
-| last720d | 2024-12-09 | 5 | 48 | 8 | 24 | 9 | 49 |
+| 30d | 2026-10-31 | 0 | 13 | 3 | 5 | 1 | 15 |
+| last60d | 2026-10-01 | 1 | 25 | 3 | 12 | 1 | 28 |
+| 90d | 2026-09-01 | 1 | 26 | 3 | 13 | 1 | 30 |
+| last180d | 2026-06-03 | 1 | 34 | 4 | 15 | 1 | 34 |
+| 360d | 2025-12-05 | 2 | 40 | 4 | 16 | 1 | 40 |
+| last720d | 2024-12-10 | 5 | 52 | 4 | 26 | 6 | 53 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:45:19Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:45:58Z._
