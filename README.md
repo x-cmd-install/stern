@@ -14,11 +14,11 @@ x install stern
 
 ## Code insight
 
-Total: **7,194** lines of code across **47** files in the top 5 languages.
+Total: **7,268** lines of code across **47** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,089 | 452 | 746 | 32 |
+| Go | 7,163 | 451 | 756 | 32 |
 | Makefile | 60 | 0 | 20 | 1 |
 | Yaml | 27 | 0 | 0 | 12 |
 | Sh | 13 | 1 | 4 | 1 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.0` (2026-10-22)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-06
 - **Assets in release**: 10
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 217 · **Open PRs**: 4 · **Closed issues**: 146 · **Open issues**: 26 · **Commits**: 350
+- **Releases**: 28 · **Merged PRs**: 218 · **Open PRs**: 3 · **Closed issues**: 163 · **Open issues**: 9 · **Commits**: 351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 14 | 3 | 5 | 1 | 17 |
-| last60d | 2026-10-06 | 1 | 27 | 3 | 13 | 1 | 30 |
-| 90d | 2026-09-06 | 1 | 27 | 3 | 14 | 1 | 32 |
-| last180d | 2026-06-08 | 1 | 36 | 4 | 16 | 1 | 36 |
-| 360d | 2025-12-10 | 2 | 42 | 4 | 16 | 1 | 42 |
-| last720d | 2024-12-15 | 5 | 54 | 4 | 27 | 6 | 55 |
+| 30d | 2026-11-06 | 0 | 14 | 2 | 5 | 0 | 10 |
+| last60d | 2026-10-07 | 1 | 28 | 2 | 14 | 0 | 31 |
+| 90d | 2026-09-07 | 1 | 28 | 2 | 15 | 0 | 33 |
+| last180d | 2026-06-09 | 1 | 37 | 3 | 17 | 0 | 37 |
+| 360d | 2025-12-11 | 2 | 43 | 3 | 17 | 0 | 43 |
+| last720d | 2024-12-16 | 5 | 55 | 3 | 31 | 2 | 56 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:54:26Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:44:11Z._
