@@ -42,27 +42,27 @@ x install stern
 ## 发布
 
 - **最新版本**: `v1.35.0` (2026-10-22)
-- **最近提交**: 2026-12-06
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 4,935 · **Fork**: 186 · **开放 issue**: 172 · **贡献者**: 72
+- **Star**: 4,937 · **Fork**: 189 · **开放 issue**: 173 · **贡献者**: 73
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 218 · **开放 PR**: 3 · **已关闭 issue**: 163 · **开放 issue**: 9 · **提交数**: 351
+- **发布数**: 28 · **已合并 PR**: 219 · **开放 PR**: 6 · **已关闭 issue**: 164 · **开放 issue**: 9 · **提交数**: 352
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 14 | 2 | 5 | 0 | 10 |
-| last60d | 2026-10-07 | 1 | 28 | 2 | 14 | 0 | 31 |
-| 90d | 2026-09-07 | 1 | 28 | 2 | 15 | 0 | 33 |
-| last180d | 2026-06-09 | 1 | 37 | 3 | 17 | 0 | 37 |
-| 360d | 2025-12-11 | 2 | 43 | 3 | 17 | 0 | 43 |
-| last720d | 2024-12-16 | 5 | 55 | 3 | 31 | 2 | 56 |
+| 30d | 2026-11-08 | 0 | 12 | 4 | 5 | 1 | 11 |
+| last60d | 2026-10-09 | 1 | 29 | 5 | 14 | 1 | 32 |
+| 90d | 2026-09-09 | 1 | 29 | 5 | 15 | 1 | 34 |
+| last180d | 2026-06-11 | 1 | 38 | 6 | 17 | 1 | 38 |
+| 360d | 2025-12-13 | 2 | 44 | 6 | 17 | 1 | 44 |
+| last720d | 2024-12-18 | 5 | 56 | 6 | 31 | 3 | 57 |
 
 ## Release 资产
 
@@ -79,6 +79,19 @@ x install stern
 | [stern_1.35.0_windows_arm64.tar.gz](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.tar.gz) | 12.6 MiB | `native/win/arm64` |
 | [stern_1.35.0_windows_arm64.zip](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.zip) | 12.6 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/stern) 上共有 **41** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.35.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.35.0` | ✅ latest |
+| Void | `1.35.0` | ✅ latest |
+| Alpine edge | `1.33.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.35.0` | ✅ latest |
+
 ## 改进这些数据
 
 stern 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `stern` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +101,4 @@ stern 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:44:11Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:59:16Z._
