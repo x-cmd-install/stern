@@ -11,65 +11,18 @@
   subrepo: devops
   binname: stern
   visiblename: stern
-  version: 1.35.0
-  origversion: 1.35.0-2~ops2deb
-  status: newest
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.34.0
-  origversion: 1.34.0-2~ops2deb
+  version: 1.29.0
+  origversion: 1.29.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
+- repo: homebrew
+  srcname: stern
   visiblename: stern
-  version: 1.33.1
-  origversion: 1.33.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.33.0
-  origversion: 1.33.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.32.0
-  origversion: 1.32.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.31.0
-  origversion: 1.31.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.25.0
-  origversion: 1.25.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tail multiple Kubernetes pods & their containers
 - repo: alpine_edge
   subrepo: testing
   srcname: stern
@@ -147,22 +100,6 @@
   origversion: null
   status: newest
   summary: Tail multiple Kubernetes pods & their containers
-- repo: homebrew
-  srcname: stern
-  visiblename: stern
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Tail multiple Kubernetes pods & their containers
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.24.0
-  origversion: 1.24.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: macports
   srcname: sysutils/stern
   binname: stern
@@ -271,6 +208,17 @@
     - florian@florianstroeger.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: stern
+  visiblename: stern
+  version: 1.35.0
+  origversion: null
+  status: newest
+  summary: Multi pod and container log tailing for Kubernetes
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: stern
   visiblename: stern
@@ -298,17 +246,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: stern
-  binname: stern
-  visiblename: stern
-  version: 1.35.0
-  origversion: 1.35.0-1
-  status: newest
-  summary: Multi pod and container log tailing for Kubernetes
-  licenses:
-    - Apache-2.0
 - repo: pkgsrc_2026_2
   srcname: net/stern
   binname: stern
@@ -394,8 +331,53 @@
   subrepo: devops
   binname: stern
   visiblename: stern
-  version: 1.29.0
-  origversion: 1.29.0-2~ops2deb
+  version: 1.35.0
+  origversion: 1.35.0-2~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.34.0
+  origversion: 1.34.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.33.1
+  origversion: 1.33.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.33.0
+  origversion: 1.33.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.32.0
+  origversion: 1.32.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.31.0
+  origversion: 1.31.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -423,6 +405,24 @@
   visiblename: stern
   version: 1.26.0
   origversion: 1.26.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.25.0
+  origversion: 1.25.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.24.0
+  origversion: 1.24.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
