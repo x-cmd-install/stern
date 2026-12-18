@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,944 · **Forks**: 191 · **Open issues**: 174 · **Contributors**: 75
+- **Stars**: 4,944 · **Forks**: 190 · **Open issues**: 174 · **Contributors**: 75
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 8 | 2 | 4 | 0 | 12 |
-| last60d | 2026-10-18 | 1 | 30 | 2 | 15 | 0 | 31 |
-| 90d | 2026-09-18 | 1 | 33 | 2 | 17 | 0 | 36 |
-| last180d | 2026-06-20 | 1 | 39 | 3 | 18 | 0 | 40 |
-| 360d | 2025-12-22 | 2 | 48 | 3 | 19 | 0 | 48 |
-| last720d | 2024-12-27 | 5 | 60 | 3 | 32 | 1 | 61 |
+| 30d | 2026-11-18 | 0 | 7 | 2 | 4 | 0 | 12 |
+| last60d | 2026-10-19 | 1 | 29 | 2 | 15 | 0 | 31 |
+| 90d | 2026-09-19 | 1 | 33 | 2 | 17 | 0 | 36 |
+| last180d | 2026-06-21 | 1 | 39 | 3 | 18 | 0 | 40 |
+| 360d | 2025-12-23 | 2 | 48 | 3 | 19 | 0 | 48 |
+| last720d | 2024-12-28 | 5 | 60 | 3 | 32 | 1 | 61 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:13:43Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:04Z._
