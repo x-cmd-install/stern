@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,947 · **Forks**: 192 · **Open issues**: 176 · **Contributors**: 75
+- **Stars**: 4,947 · **Forks**: 192 · **Open issues**: 177 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 223 · **Open PRs**: 5 · **Closed issues**: 166 · **Open issues**: 10 · **Commits**: 356
+- **Releases**: 28 · **Merged PRs**: 223 · **Open PRs**: 6 · **Closed issues**: 166 · **Open issues**: 11 · **Commits**: 356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 7 | 4 | 4 | 2 | 12 |
-| last60d | 2026-10-24 | 0 | 24 | 4 | 12 | 2 | 23 |
-| 90d | 2026-09-24 | 1 | 33 | 4 | 17 | 2 | 36 |
-| last180d | 2026-06-26 | 1 | 39 | 5 | 18 | 2 | 40 |
-| 360d | 2025-12-28 | 2 | 48 | 5 | 19 | 2 | 48 |
-| last720d | 2025-01-02 | 5 | 60 | 5 | 32 | 3 | 61 |
+| 30d | 2026-11-24 | 0 | 6 | 5 | 4 | 3 | 12 |
+| last60d | 2026-10-25 | 0 | 21 | 5 | 9 | 3 | 23 |
+| 90d | 2026-09-25 | 1 | 33 | 5 | 17 | 3 | 36 |
+| last180d | 2026-06-27 | 1 | 39 | 6 | 18 | 3 | 40 |
+| 360d | 2025-12-29 | 2 | 48 | 6 | 19 | 3 | 48 |
+| last720d | 2025-01-03 | 5 | 60 | 6 | 32 | 4 | 61 |
 
 ## Release assets
 
@@ -79,6 +79,19 @@ Lowest-scoring checks:
 | [stern_1.35.0_windows_arm64.tar.gz](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.tar.gz) | 12.6 MiB | `native/win/arm64` |
 | [stern_1.35.0_windows_arm64.zip](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.zip) | 12.6 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **41** distros on [repology.org](https://repology.org/project/stern). **14** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.35.0` | ✅ latest |
+| Homebrew | `1.35.0` | ✅ latest |
+| Nix unstable | `1.35.0` | ✅ latest |
+| Void | `1.35.0` | ✅ latest |
+| Alpine edge | `1.33.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.35.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `stern` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +101,4 @@ Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:09:32Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:14:20Z._
