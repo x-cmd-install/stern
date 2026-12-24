@@ -1,28 +1,46 @@
-- repo: wakemeops
-  subrepo: devops
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: stern
   binname: stern
   visiblename: stern
-  version: 1.30.0
-  origversion: 1.30.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.29.0
-  origversion: 1.29.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: homebrew
+  version: 1.35.0
+  origversion: 1.35.0-1
+  status: newest
+  summary: Multi pod and container log tailing for Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
   srcname: stern
   visiblename: stern
-  version: HEAD
+  version: 1.29.0
   origversion: null
-  status: rolling
-  summary: Tail multiple Kubernetes pods & their containers
+  status: outdated
+  summary: Multi pod and container log tailing for Kubernetes
+  maintainers:
+    - maxbode@gmail.com
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.24.0
+  origversion: 1.24.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: stern
+  binname: stern
+  visiblename: stern
+  version: 1.35.0
+  origversion: 1.35.0-1
+  status: newest
+  summary: Multi pod and container log tailing for Kubernetes
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: stern
@@ -100,6 +118,13 @@
   origversion: null
   status: newest
   summary: Tail multiple Kubernetes pods & their containers
+- repo: homebrew
+  srcname: stern
+  visiblename: stern
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tail multiple Kubernetes pods & their containers
 - repo: macports
   srcname: sysutils/stern
   binname: stern
@@ -124,40 +149,6 @@
   origversion: 1.35.0-1
   status: newest
   summary: Multi pod and container log tailing for Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: stern
-  binname: stern
-  visiblename: stern
-  version: 1.35.0
-  origversion: 1.35.0-1
-  status: newest
-  summary: Multi pod and container log tailing for Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: stern
-  binname: stern
-  visiblename: stern
-  version: 1.35.0
-  origversion: 1.35.0-1
-  status: newest
-  summary: Multi pod and container log tailing for Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: stern
-  visiblename: stern
-  version: 1.29.0
-  origversion: null
-  status: outdated
-  summary: Multi pod and container log tailing for Kubernetes
-  maintainers:
-    - maxbode@gmail.com
-    - florian@florianstroeger.com
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_11
@@ -239,7 +230,7 @@
     - stern-debugsource
   visiblename: stern
   version: 1.35.0
-  origversion: 1.35.0-1.1
+  origversion: 1.35.0-1.2
   status: newest
   summary: Multi pod and container log tailing for Kubernetes
   licenses:
@@ -263,7 +254,7 @@
   binname: stern
   visiblename: net/stern
   version: 1.30.0
-  origversion: 1.30.0nb22
+  origversion: 1.30.0nb23
   status: outdated
   summary: Multi pod and container log tailing for Kubernetes
   maintainers:
@@ -275,7 +266,7 @@
   binname: stern
   visiblename: net/stern
   version: 1.30.0
-  origversion: 1.30.0nb23
+  origversion: 1.30.0nb24
   status: outdated
   summary: Multi pod and container log tailing for Kubernetes
   maintainers:
@@ -385,6 +376,24 @@
   subrepo: devops
   binname: stern
   visiblename: stern
+  version: 1.30.0
+  origversion: 1.30.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
+  version: 1.29.0
+  origversion: 1.29.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: stern
+  visiblename: stern
   version: 1.28.0
   origversion: 1.28.0-2~ops2deb
   status: legacy
@@ -414,15 +423,6 @@
   visiblename: stern
   version: 1.25.0
   origversion: 1.25.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: stern
-  visiblename: stern
-  version: 1.24.0
-  origversion: 1.24.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
