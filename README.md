@@ -14,11 +14,11 @@ x install stern
 
 ## Code insight
 
-Total: **7,378** lines of code across **48** files in the top 5 languages.
+Total: **7,624** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,273 | 458 | 769 | 33 |
+| Go | 7,519 | 481 | 792 | 33 |
 | Makefile | 60 | 0 | 20 | 1 |
 | Yaml | 27 | 0 | 0 | 12 |
 | Sh | 13 | 1 | 4 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.0` (2026-10-22)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2027-01-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,948 · **Forks**: 196 · **Open issues**: 179 · **Contributors**: 75
+- **Stars**: 4,950 · **Forks**: 196 · **Open issues**: 181 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 223 · **Open PRs**: 11 · **Closed issues**: 166 · **Open issues**: 13 · **Commits**: 356
+- **Releases**: 28 · **Merged PRs**: 229 · **Open PRs**: 5 · **Closed issues**: 171 · **Open issues**: 10 · **Commits**: 362
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 4 | 10 | 2 | 5 | 6 |
-| last60d | 2026-11-01 | 0 | 21 | 10 | 9 | 5 | 23 |
-| 90d | 2026-10-02 | 1 | 33 | 10 | 16 | 5 | 36 |
-| last180d | 2026-07-04 | 1 | 39 | 11 | 18 | 5 | 40 |
-| 360d | 2026-01-05 | 2 | 48 | 11 | 19 | 5 | 48 |
-| last720d | 2025-01-10 | 5 | 59 | 11 | 32 | 6 | 60 |
+| 30d | 2026-12-02 | 0 | 10 | 4 | 7 | 2 | 12 |
+| last60d | 2026-11-02 | 0 | 27 | 4 | 14 | 2 | 29 |
+| 90d | 2026-10-03 | 1 | 39 | 4 | 21 | 2 | 42 |
+| last180d | 2026-07-05 | 1 | 45 | 5 | 23 | 2 | 46 |
+| 360d | 2026-01-06 | 2 | 54 | 5 | 24 | 2 | 54 |
+| last720d | 2025-01-11 | 5 | 65 | 5 | 37 | 3 | 66 |
 
 ## Release assets
 
@@ -79,19 +79,6 @@ Lowest-scoring checks:
 | [stern_1.35.0_windows_arm64.tar.gz](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.tar.gz) | 12.6 MiB | `native/win/arm64` |
 | [stern_1.35.0_windows_arm64.zip](https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_windows_arm64.zip) | 12.6 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **41** distros on [repology.org](https://repology.org/project/stern). **14** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.35.0` | ✅ latest |
-| Homebrew | `1.35.0` | ✅ latest |
-| Nix unstable | `1.35.0` | ✅ latest |
-| Void | `1.35.0` | ✅ latest |
-| Alpine edge | `1.33.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.35.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `stern` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +88,4 @@ Install metadata for stern lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:30:45Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:00:45Z._
